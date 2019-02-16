@@ -1,3 +1,4 @@
+## Installation
 Install NuGet:
 ```
 Install-Package NWrath.Logging
